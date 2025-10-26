@@ -1,4 +1,5 @@
 # fallback_agent.py
 class FallbackAgent:
-    def handle_fallback(self, query):
-        return "[Fallback Agent] I couldn’t determine your intent clearly. Could you please rephrase?"
+    def run(self, state):
+        state["answer"] = "[Fallback Agent] I could not determine the intent. Please clarify."
+        return state

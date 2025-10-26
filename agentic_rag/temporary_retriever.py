@@ -1,5 +1,4 @@
 # temporary_retriever.py
-# temporary_retriever.py
 class TemporaryRetriever:
     def __init__(self):
         self.docs = {
@@ -13,4 +12,4 @@ class TemporaryRetriever:
         elif "claim" in query.lower():
             return self.docs["claims"]
         else:
-            return "No relevant document found in temporary retriever."
+            return "No relevant document found."
